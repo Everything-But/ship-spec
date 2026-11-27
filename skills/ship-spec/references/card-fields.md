@@ -8,9 +8,8 @@ The **work date** is `current_time` minus 6 hours, date part only. Work done bef
 
 ## Every card
 
-Set these on the first card and on each repo card, and no other field.
+Set these on the first card and on each repo card, and no other field. Never change a card's name: the first card keeps the name it has, and a repo card was named when it was created, as the tracker doc says.
 
-- Name: `[<TASK-ID>] <card name>`, from its Task Card. Where the first card's name already starts with a `[<TASK-ID>]`, keep it.
 - Description: the block the tracker doc gives for a repo card. On the first card, keep what is there and add the block at the end; where an earlier run added one, replace it.
 - Custom fields: read them with `clickup_get_custom_fields` for the list and the folder, then:
   - `Project`: this spec's project. Where the first card already has a value, keep it and give the repo cards the same.

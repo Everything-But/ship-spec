@@ -1,6 +1,6 @@
 ---
 name: ship-spec
-description: "After /to-spec or a grilling session: create a ClickUp card for each extra repository the spec changes, fill every card's name, description and fields from its Task Card, commit and push the planning docs on the first card's branch, and ask the plan reviewer on each card to approve the plan. Also ships a fix plan: a change to a plan that was already approved."
+description: "After /to-spec or a grilling session: create a ClickUp card for each extra repository the spec changes, fill every card's description and fields from its Task Card, commit and push the planning docs on the first card's branch, and ask the plan reviewer on each card to approve the plan. Also ships a fix plan: a change to a plan that was already approved."
 disable-model-invocation: true
 ---
 
@@ -53,7 +53,7 @@ A **fix plan** changes a plan that was already approved. For a fix plan, read `r
 ## 2. Card fields
 
 1. Read `references/card-fields.md`.
-2. Set each card's name, description and fields in one `clickup_update_task` call per card.
+2. Set each card's description and fields in one `clickup_update_task` call per card. Leave every card's name as it is.
 
 **Done** when `clickup_get_task` with `include: ["custom_fields"]` on every card shows every value you set.
 
