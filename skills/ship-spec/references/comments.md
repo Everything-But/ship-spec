@@ -1,12 +1,13 @@
 # Review request comment
 
-One comment on each card. The plan is reviewed and approved in that comment's thread, so it carries the card's whole Task Card.
+One comment on each card, posted only when the user picked a reviewer to tag. It points the reviewer at the plan PR and carries the card's whole Task Card, so the card reads on its own.
 
 Write the mention as `[@<username>](#user_mention#<id>)`, with the numeric id from `clickup_resolve_assignees`. Copy the Task Card's parts from the spec as written. The spec link is the spec file's URL on the pushed branch of the fork.
 
 ```markdown
 [@<reviewer>](#user_mention#<id>) please review the plan for `[<TASK-ID>] <card name>`
 
+- **Plan PR:** <PR URL>
 - **Spec file:** [`<spec path>`](<spec URL on the pushed branch>), branch `<branch>` in `<spec repo>`
 - **Repository:** <repo> · **Type:** <Type> · **Points:** <N>
 - **Owned Paths:**

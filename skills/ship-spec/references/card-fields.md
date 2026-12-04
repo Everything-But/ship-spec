@@ -16,7 +16,7 @@ Set these on the first card and on each repo card, and no other field. Never cha
   - `Repository`: the Task Card's repository.
   - `Type`: the Task Card's Type. Where the first card already has a value, keep it.
   - `Starting on`, and any other date field that means "started": the work date. Where the first card already has one, keep it: work on the card started earlier.
-  - `PR Link`: empty. It is set when the card's draft PR opens, as the tracker doc says.
+  - `PR Link`: empty here. The first card's is set when the plan PR opens in step 4; a repo card's when its own draft PR opens, as the tracker doc says.
   - Any field nothing true fills yet, such as `Completed on` until the card is done: empty. Tell the user which fields you left empty and why.
 
 Sprint points and time estimates go on the cards' subtasks, in `/to-tickets`. ClickUp sums them into each card.

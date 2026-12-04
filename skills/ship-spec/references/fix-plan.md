@@ -7,7 +7,7 @@ A **fix plan** changes a plan that was already approved: the first card is past 
 - **Kind of plan**: ask it first. When the first card's ID is already known, call `clickup_get_task` on it before asking. Recommend `Fix plan` when its status is past `backlog`, else `New plan`.
 - **Branch**: stay on the first card's branch (one branch per card). Skip the rebase question.
 - **Base branch**: the base the card's branch already starts from. Recommend it first.
-- **Reviewer**: `No review` (default), the tracker doc's plan reviewer, `Someone else`. The plan was approved once, so a fix plan usually needs no review, but the user sometimes wants one before implementing.
+- **Reviewer to tag**: `No tag` (default), the tracker doc's plan reviewer, `Someone else`. The plan was approved once, so a fix plan usually needs no review, but the user sometimes wants one before implementing.
 
 ## 1. Cards
 
@@ -20,9 +20,12 @@ A **fix plan** changes a plan that was already approved: the first card is past 
 ## 3. Commit and push
 
 - Commit as `docs(<area>): spec fix <Feature>`.
-- Push to the first card's branch. If a PR is already open for that branch, the push updates it.
+- Push to the first card's branch.
 
-## 4. Review request
+## 4. Plan PR
 
-- `No review`: skip it.
+- The card's PR is usually open already, and the push updated it: leave its title, body and state as they are. Open one only where the branch has none.
+
+## 5. Review request
+
 - A reviewer: post the review request on each card the fix changes.
