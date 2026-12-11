@@ -46,7 +46,7 @@ A **fix plan** changes a plan that was already approved. For a fix plan, read `r
 ## 1. Cards
 
 1. Call `clickup_get_user`. Keep the user's id and `current_time`.
-2. Call `clickup_get_task` on the first card with `include: ["custom_fields"]`. If it is not assigned to the user, stop with `TASK OWNERSHIP INVALID`. Keep its list id, name, description, priority, `Project`, `Type` and `Starting on`.
+2. Call `clickup_get_task` on the first card with `include: ["custom_fields"]`. If it is not assigned to the user, stop with `TASK OWNERSHIP INVALID`. Keep its list id, name, description, priority, `Project`, `Type`, start date and `Starting on`.
 3. For each other Task Card whose `ClickUp:` line has no ID, create its repo card as the tracker doc says.
 4. Write each new card's ID into its Task Card's `ClickUp:` line in the spec.
 
